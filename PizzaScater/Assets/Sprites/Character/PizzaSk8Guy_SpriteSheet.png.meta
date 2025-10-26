@@ -43,7 +43,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -134,7 +134,1078 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 366c6628b33b958418ba7fa15f2b1793
+      internalID: -1267891492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e591d21950dd0ce4ea27f32fab148538
+      internalID: 1771404047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f703be380d481c0439eb607c798e60ab
+      internalID: -204609453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9906ad3335f6aed4ebc639c2a76d1b12
+      internalID: 2129116762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caa53cc11200d254b8ff61cbd2929b75
+      internalID: -1070580121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 1523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4913a9d121f311644ba6629bd04097b1
+      internalID: 348001327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 376a92ddcdfd6ca408015bc7aa8532bb
+      internalID: -279645719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 1523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 306f9b84a31ad8b40ab48c3a2381ef7a
+      internalID: -1453025865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9348a8924e26f454ea00a121e6de9789
+      internalID: 402010025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a25fa053e82f5d149b0e6d304f17c4a9
+      internalID: -842508235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16c608a022027cc4b8372bb37cbe6c32
+      internalID: -212239185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1693de3b782c5db4a923fccd2e0b20f9
+      internalID: 1863427066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79a8f47fb5c0c3f439a83fb604a657d6
+      internalID: 385022727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 1273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74408cad5f4fbf84f8c022626f2110da
+      internalID: 1411466931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ae7c63c2dd67a842ac0a6aa2b4de14b
+      internalID: 1106428675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 1273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 636d4dbeab5320340a09e992426e3157
+      internalID: 1250779552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1023
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 054edfb3b8072d841a375bdeb7546ab7
+      internalID: 1802966429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1023
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eefc8b9a91a00a46b8b1088e20587ba
+      internalID: 1677745691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1023
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93e07b41d5ad6c346a0bd361a3f8b9db
+      internalID: 1270278748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1023
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54c6e166b65d7c148a90d7a1298710b7
+      internalID: 463981776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1023
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96ff327450e7f31449f1e4b566c72339
+      internalID: -2032000942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 1023
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90bea6f925b465e4dbbada53622ff82c
+      internalID: 329509032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1023
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e0906db49bc5e345b02bc178d30ecf2
+      internalID: 1812559112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 1023
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3615dab17296b5b4b8cccc59eb25f511
+      internalID: -1057933679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 773
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 866001100b6394a499b247defa68f171
+      internalID: -180694750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 773
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 245f9b5dbbdb27647b6507dd3b4b4e3e
+      internalID: -344168671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 773
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d2334cd76d7ab54096267970dc9c340
+      internalID: -1633568965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 773
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46242f87abb7d4f4a8e4a91f8ab06c03
+      internalID: 1377221636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 773
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 202d71734ec91d94b80d80dbcdce9073
+      internalID: -1436947499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 773
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5082b9d39d7d5e4d98f8870b39a6aa2
+      internalID: 1263993346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 773
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13b57ecc2d9311c4e8a44d295b5a0da6
+      internalID: -1125711940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 773
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65ead569aa18108459a2b7f7bf856426
+      internalID: -1198343354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b087bc98fc0f5a42895e21b93e2e1a4
+      internalID: 1548622353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0ed6efa4817b854caa38aabb7cd42fe
+      internalID: -1356613121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b9752f5d5dd65949aea879a73647e79
+      internalID: -1201910675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28a0c8e7a8f22e94d9db67b15a317789
+      internalID: -1712633908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a432fb0ecb0fc2747987fd7d1953559f
+      internalID: 189120556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8841822545ffb4b4b96b95bfcc991080
+      internalID: -63487897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d2c11a883e3e364e976bb84604f37c3
+      internalID: -1557740096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 523
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 096b198b688ddb540a1790c42c3c1c19
+      internalID: 785784740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9791d7edf03f3f4bb7b587d26702dbb
+      internalID: 1748129484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca54f53234013404c9ee7a882ca48b45
+      internalID: 1483107425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c068d91ee3d9c94cace370bd8dae4c0
+      internalID: -1737846194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b0afd17fd2a100408360c0cbf99a62c
+      internalID: 624504700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eab1c56fe7234444895ca366b5406df3
+      internalID: 869588875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc957b30cf34b3c4cb8807391c664192
+      internalID: 624907202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f9741351f5b1144aa08d9419141e500
+      internalID: -217720979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 273
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7583bfce90a834443b803e2febdbeb62
+      internalID: -958077941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cc9db587ee29fc4bab635d348eb1ad2
+      internalID: 1768838769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 23
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cd83060de186814a854c9cc9689c141
+      internalID: 1516556068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PizzaSk8Guy_SpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 23
+        width: 250
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19a5974856b91484fb770fd8b449df16
+      internalID: -1927892112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -145,7 +1216,58 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      PizzaSk8Guy_SpriteSheet_0: -1267891492
+      PizzaSk8Guy_SpriteSheet_1: 1771404047
+      PizzaSk8Guy_SpriteSheet_10: -212239185
+      PizzaSk8Guy_SpriteSheet_11: 1863427066
+      PizzaSk8Guy_SpriteSheet_12: 385022727
+      PizzaSk8Guy_SpriteSheet_13: 1411466931
+      PizzaSk8Guy_SpriteSheet_14: 1106428675
+      PizzaSk8Guy_SpriteSheet_15: 1250779552
+      PizzaSk8Guy_SpriteSheet_16: 1802966429
+      PizzaSk8Guy_SpriteSheet_17: 1677745691
+      PizzaSk8Guy_SpriteSheet_18: 1270278748
+      PizzaSk8Guy_SpriteSheet_19: 463981776
+      PizzaSk8Guy_SpriteSheet_2: -204609453
+      PizzaSk8Guy_SpriteSheet_20: -2032000942
+      PizzaSk8Guy_SpriteSheet_21: 329509032
+      PizzaSk8Guy_SpriteSheet_22: 1812559112
+      PizzaSk8Guy_SpriteSheet_23: -1057933679
+      PizzaSk8Guy_SpriteSheet_24: -180694750
+      PizzaSk8Guy_SpriteSheet_25: -344168671
+      PizzaSk8Guy_SpriteSheet_26: -1633568965
+      PizzaSk8Guy_SpriteSheet_27: 1377221636
+      PizzaSk8Guy_SpriteSheet_28: -1436947499
+      PizzaSk8Guy_SpriteSheet_29: 1263993346
+      PizzaSk8Guy_SpriteSheet_3: 2129116762
+      PizzaSk8Guy_SpriteSheet_30: -1125711940
+      PizzaSk8Guy_SpriteSheet_31: -1198343354
+      PizzaSk8Guy_SpriteSheet_32: 1548622353
+      PizzaSk8Guy_SpriteSheet_33: -1356613121
+      PizzaSk8Guy_SpriteSheet_34: -1201910675
+      PizzaSk8Guy_SpriteSheet_35: -1712633908
+      PizzaSk8Guy_SpriteSheet_36: 189120556
+      PizzaSk8Guy_SpriteSheet_37: -63487897
+      PizzaSk8Guy_SpriteSheet_38: -1557740096
+      PizzaSk8Guy_SpriteSheet_39: 785784740
+      PizzaSk8Guy_SpriteSheet_4: -1070580121
+      PizzaSk8Guy_SpriteSheet_40: 1748129484
+      PizzaSk8Guy_SpriteSheet_41: 1483107425
+      PizzaSk8Guy_SpriteSheet_42: -1737846194
+      PizzaSk8Guy_SpriteSheet_43: 624504700
+      PizzaSk8Guy_SpriteSheet_44: 869588875
+      PizzaSk8Guy_SpriteSheet_45: 624907202
+      PizzaSk8Guy_SpriteSheet_46: -217720979
+      PizzaSk8Guy_SpriteSheet_47: -958077941
+      PizzaSk8Guy_SpriteSheet_48: 1768838769
+      PizzaSk8Guy_SpriteSheet_49: 1516556068
+      PizzaSk8Guy_SpriteSheet_5: 348001327
+      PizzaSk8Guy_SpriteSheet_50: -1927892112
+      PizzaSk8Guy_SpriteSheet_6: -279645719
+      PizzaSk8Guy_SpriteSheet_7: -1453025865
+      PizzaSk8Guy_SpriteSheet_8: 402010025
+      PizzaSk8Guy_SpriteSheet_9: -842508235
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
