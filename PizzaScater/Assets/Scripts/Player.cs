@@ -10,6 +10,7 @@ public class Player : MonoBehaviour
     [SerializeField] private Transform groundCheck;
     private Animator animator;
     private bool isGrounded;
+    public bool hasStartedGame = false;
 
     private void Awake()
     {
@@ -21,6 +22,7 @@ public class Player : MonoBehaviour
     }
     private void FixedUpdate()
     {
+        if (!hasStartedGame) return;
         CheckGrounded();
         HandleMovement();
     }
