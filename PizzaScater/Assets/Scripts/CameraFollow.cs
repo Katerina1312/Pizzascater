@@ -5,6 +5,7 @@ using UnityEngine;
 public class CameraFollow : MonoBehaviour
 {
     public float followSpeed = 2f;
+    public float yAdjustment = 1f;
     [SerializeField] private Transform target;
     public bool fallBehindCam = false;
 
@@ -13,7 +14,7 @@ public class CameraFollow : MonoBehaviour
     {
         if (target && !fallBehindCam)
         {
-            Vector3 newPos = new Vector3(target.position.x, target.position.y / 8, -10);
+            Vector3 newPos = new Vector3(target.position.x, (target.position.y / 8) + yAdjustment, -10);
             transform.position = Vector3.Slerp(transform.position, newPos, followSpeed * Time.deltaTime);
         }
         else
