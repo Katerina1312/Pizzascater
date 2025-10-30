@@ -76,6 +76,10 @@ public class Player : MonoBehaviour
     {
         isJumping = false;
         onGroundReset = true;
-        
+
+    }
+    public Vector3 GetPosition()
+    {
+        return transform.position;
     }
 }
