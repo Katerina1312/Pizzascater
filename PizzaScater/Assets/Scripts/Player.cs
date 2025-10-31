@@ -7,10 +7,14 @@ public class Player : MonoBehaviour
     [Header("Scene refs")]
 
     [SerializeField] private LayerMask groundLayerMask;
+    [SerializeField] GameManager gameManager;
     private new Rigidbody2D rigidbody2D;
     private BoxCollider2D boxCollider2D;
     [SerializeField] private Transform groundCheck;
     private Animator animator;
+    public bool isDead = false;
+    public bool isGrinding;
+
 
     [Header("Jumping:")]
     public bool isGrounded;
@@ -18,6 +22,7 @@ public class Player : MonoBehaviour
     private float jumpVelocity;
     private float maxJumpHeight = 10f;
     private bool onGroundReset = false;
+    
 
 
 
@@ -33,6 +38,11 @@ public class Player : MonoBehaviour
     }
     private void FixedUpdate()
     {
+        if(isDead)
+        {
+            DestroyImmediate(rigidbody2D);
+            return;
+        }
         if (!hasStartedGame) return;
         CheckGrounded();
         if (isJumping)
@@ -49,7 +59,18 @@ public class Player : MonoBehaviour
         {
             animator.SetBool("isJumping", false);
         }
+
+
         HandleMovement();
+
+        if (!isDead && GetPosition().y < -4f)
+        {
+            Die();
+        }
+
+        float angle = Vector2.Angle(transform.up, Vector2.up);
+        if (angle > 60f)
+            Die();
     }
     private void CheckGrounded()
     {
@@ -62,6 +83,8 @@ public class Player : MonoBehaviour
         float moveSpeed = 6f;
         rigidbody2D.velocity = new Vector2(+moveSpeed, rigidbody2D.velocity.y);
     }
+
+
     public void Jump()
     {
         if (isGrounded)
@@ -69,15 +92,38 @@ public class Player : MonoBehaviour
             jumpVelocity = maxJumpHeight;
             animator.SetFloat("jumpType", Random.Range(0, 4));
             isJumping = true;
-
         }
     }
+
+    public void Die()
+    {
+        isDead = true;
+        rigidbody2D.velocity = Vector3.zero;
+        Destroy(gameObject);
+        gameManager.GameOver();
+    }
+
+
+
     public void Land()
     {
         isJumping = false;
         onGroundReset = true;
 
     }
+
+    public void StartGrinding()
+    {
+        isGrinding = true;
+        animator.SetFloat("grindType", Random.Range(0, 3));
+        animator.SetBool("isGrinding", true);
+    }
+    public void EndGrid()
+    {
+        isGrinding = false;
+         animator.SetBool("isGrinding", false);
+    }
+
     public Vector3 GetPosition()
     {
         return transform.position;
