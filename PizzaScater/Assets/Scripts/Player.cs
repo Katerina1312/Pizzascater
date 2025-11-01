@@ -75,7 +75,14 @@ public class Player : MonoBehaviour
     private void CheckGrounded()
     {
         Collider2D[] colliders = Physics2D.OverlapCircleAll(groundCheck.position, 0.2f, groundLayerMask);
-        isGrounded = colliders.Length > 0;
+        if (isGrinding)
+        {
+            isGrounded = true;
+        }
+        else
+        {
+            isGrounded = colliders.Length > 0;
+        }
     }
 
     private void HandleMovement()
@@ -109,6 +116,7 @@ public class Player : MonoBehaviour
     {
         isJumping = false;
         onGroundReset = true;
+        gameManager.AddPoints(10);
 
     }
 
@@ -121,7 +129,8 @@ public class Player : MonoBehaviour
     public void EndGrid()
     {
         isGrinding = false;
-         animator.SetBool("isGrinding", false);
+        animator.SetBool("isGrinding", false);
+        gameManager.AddPoints(20);
     }
 
     public Vector3 GetPosition()
