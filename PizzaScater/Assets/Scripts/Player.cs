@@ -40,7 +40,7 @@ public class Player : MonoBehaviour
     {
         if(isDead)
         {
-            DestroyImmediate(rigidbody2D);
+            Destroy(rigidbody2D);
             return;
         }
         if (!hasStartedGame) return;

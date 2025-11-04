@@ -8,6 +8,7 @@ public class Coin : MonoBehaviour
     private void Awake()
     {
         gameManager = FindObjectOfType<GameManager>();
+        Destroy(gameObject, 5f);
     }
         private void OnTriggerEnter2D(Collider2D other)
     {

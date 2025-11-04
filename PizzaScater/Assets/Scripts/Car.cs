@@ -6,14 +6,19 @@ public class Car : MonoBehaviour
 {
     private Player player;
     private Rigidbody2D rigidbody2D;
+    private SpriteRenderer spriteRenderer;
+    [SerializeField] List<Sprite> carSprites;
     void Awake()
     {
         player = FindObjectOfType<Player>();
         rigidbody2D = GetComponent<Rigidbody2D>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        spriteRenderer.sprite = carSprites[Random.Range(0, carSprites.Count)];
+        Destroy(gameObject, 5f);
 
     }
 
-    private void OnCollisionEnter2D (Collision2D other)
+    private void OnCollisionEnter2D(Collision2D other)
     {
         if (other.gameObject.tag == "Player")
         {
@@ -22,6 +27,10 @@ public class Car : MonoBehaviour
     }
     private void FixedUpdate()
     {
+        if (transform.position.y < -5f)
+            Destroy(gameObject);
+        
+
         if (rigidbody2D != null)
         {
             float moveSpeed = 2f;
