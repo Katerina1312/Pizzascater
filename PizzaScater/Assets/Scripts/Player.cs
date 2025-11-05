@@ -68,13 +68,15 @@ public class Player : MonoBehaviour
             Die();
         }
 
-        float angle = Vector2.Angle(transform.up, Vector2.up);
+       /*  float angle = Vector2.Angle(transform.up, Vector2.up);
         if (angle > 60f)
+        {
             Die();
+        } */
     }
     private void CheckGrounded()
-    {
-        Collider2D[] colliders = Physics2D.OverlapCircleAll(groundCheck.position, 0.2f, groundLayerMask);
+    { 
+         Collider2D[] colliders = Physics2D.OverlapCircleAll(groundCheck.position, 0.2f, groundLayerMask);
         if (isGrinding)
         {
             isGrounded = true;
@@ -82,7 +84,8 @@ public class Player : MonoBehaviour
         else
         {
             isGrounded = colliders.Length > 0;
-        }
+        } 
+        
     }
 
     private void HandleMovement()
@@ -122,6 +125,7 @@ public class Player : MonoBehaviour
 
     public void StartGrinding()
     {
+        Debug.Log("StartGrinding() вызван!");
         isGrinding = true;
         animator.SetFloat("grindType", Random.Range(0, 3));
         animator.SetBool("isGrinding", true);

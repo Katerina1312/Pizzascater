@@ -16,20 +16,20 @@ public class GrindTrigger : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.tag == "Player" && isTriggered == false)
-        {
-            if (!player.isGrounded)
-            {
-                player.StartGrinding();
-                isTriggered = true;
-            }
-        }  
-    
+       
+          if (other.CompareTag("Player") && !isTriggered)
+             {
+                 if (!player.isGrounded)
+                 {
+                     player.StartGrinding();
+                     isTriggered = true;
+                 }
+             }
     }
     private void OnTriggerExit2D(Collider2D other)
     {
-       if(other.gameObject.tag =="Player")
-         {
+        if (other.gameObject.tag == "Player")
+        {
             player.EndGrid();
             isTriggered = false;
         }
